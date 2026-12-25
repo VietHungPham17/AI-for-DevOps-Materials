@@ -9,7 +9,7 @@ Nếu bạn mới bắt đầu học DevOps, bạn có thể xem trước bộ [
 | Module | Nội dung | Tài liệu | Trạng thái |
 |:---:|---|---|---|
 | 1 | AI Coding Agents cho DevOps | [01-ai-coding-agents/](01-ai-coding-agents/) | Hoàn thành |
-| 2 | Model Context Protocol (MCP) & Kết nối Công cụ Hạ tầng | | Đang cập nhật |
+| 2 | Model Context Protocol (MCP) & Kết nối Công cụ Hạ tầng | [02-mcp-and-tool-integration/](02-mcp-and-tool-integration/) | Hoàn thành |
 | 3 | AI cho Hạ tầng (IaC) & Đường ống CI/CD | | Đang cập nhật |
 | 4 | AIOps, ChatOps & Ứng phó Sự cố | [04-aiops-chatops-and-incidents/](04-aiops-chatops-and-incidents/) | Hoàn thành |
 | 5 | Hạ tầng AI/LLM & Nền tảng MLOps | | Đang cập nhật |
