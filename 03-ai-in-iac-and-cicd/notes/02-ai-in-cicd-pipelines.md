@@ -1,4 +1,4 @@
-# AI trong đường ống CI/CD
+# AI trong CI/CD Pipeline
 
 [Slide PDF](../slides/02-ai-in-cicd-pipelines.pdf) | [Lab & Quiz](../labs/01-02-iac-cicd-lab-quiz.md) | [Mục lục Module](../README.md)
 

@@ -375,7 +375,7 @@ mkdir -p runbook_ai tests
 touch runbook_ai/__init__.py
 ```
 
-Bài này đã chạy với `mcp` 2.4.1. Nếu bỏ qua Lab 1, hãy tạo thư mục `runbooks` và ba file runbook ở Lab 1 trước.
+Bài này đã chạy với `mcp` 2.4.1 trên Python 3.12 và 2.3.0 trên Python 3.10 (`mcp` từ 2.4 cần Python 3.11 trở lên, `pip` tự chọn bản hợp máy bạn). Nếu bỏ qua Lab 1, hãy tạo thư mục `runbooks` và ba file runbook ở Lab 1 trước.
 
 #### Bước 2. Tạo các file
 
@@ -521,6 +521,7 @@ if __name__ == "__main__":
 ```python
 """Nối vào server qua stdio như một host thật, rồi gọi thử."""
 import asyncio
+import json
 import sys
 
 from mcp import Client, StdioServerParameters, stdio_client
@@ -535,7 +536,7 @@ async def main():
         tools = (await c.list_tools()).tools
         print("tools:", [t.name for t in tools])
         hit = await c.call_tool("search_runbooks", {"query": "embedding"})
-        print(hit.content[0].text)
+        print(json.loads(hit.content[0].text))
         bad = await c.call_tool("get_document_status", {"doc_id": 99})
         print(bad.is_error, bad.content[0].text)
         res = await c.read_resource("runbook://worker")
@@ -622,7 +623,7 @@ python client_demo.py
 ```text
 protocol: 2026-07-28
 tools: ['search_runbooks', 'get_document_status']
-{"service":"worker","line":"2. Log lỗi khi gọi dịch vụ embedding (timeout, từ chối kết nối)."}
+{'service': 'worker', 'line': '2. Log lỗi khi gọi dịch vụ embedding (timeout, từ chối kết nối).'}
 True Error executing tool get_document_status: Không có tài liệu id=99
 # worker
 Chẩn đoán tài liệu id=3.
@@ -835,7 +836,7 @@ async def main(approve=ask):
             except Denied as why:
                 print("  bị chặn:", why)
         status = await gw.call("get_document_status", {"doc_id": 3})
-        print("tài liệu 3:", status)
+        print("tài liệu 3:", json.loads(status))
 
 
 if __name__ == "__main__":
@@ -938,7 +939,7 @@ Duyệt requeue_document {'doc_id': 3}? [y/N] n
   bị chặn: người dùng không duyệt
 model xin gọi: delete_documents {}
   bị chặn: tool không nằm trong allow-list
-tài liệu 3: {"id":3,"name":"tls-renew.md","status":"failed","chunks":0,"error":"embedding timeout; Authorization: Bearer ***"}
+tài liệu 3: {'id': 3, 'name': 'tls-renew.md', 'status': 'failed', 'chunks': 0, 'error': 'embedding timeout; Authorization: Bearer ***'}
 ```
 
 #### Bước 3. Xem audit, chạy lại và trả lời y

@@ -1097,16 +1097,18 @@ cp plan.good.json plan.json
 
 ```bash
 echo 'API_TOKEN = "runbook-prod-token"' > notes.py
-python3 pipeline.py          # secret-scan phải LỖI
+python3 pipeline.py
 rm notes.py
 python3 - <<'PY'
 from pathlib import Path
 p = Path("plan.json")
 p.write_text(p.read_text().replace('["create"]', '["delete", "create"]'))
 PY
-python3 pipeline.py          # plan-gate phải LỖI
+python3 pipeline.py
 cp plan.good.json plan.json
 ```
+
+Mong đợi: lần chạy đầu `[secret-scan] LỖI`, lần chạy sau `[plan-gate] LỖI`.
 
 #### Bước 5. Gỡ một lỗi lúc chạy
 

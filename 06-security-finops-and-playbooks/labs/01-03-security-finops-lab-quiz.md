@@ -89,7 +89,7 @@ def generate(context: str) -> dict:
 `app.py`
 
 ```python
-"""Đường ống hỏi đáp rút gọn, mỗi lớp phòng thủ bật tắt được."""
+"""Pipeline hỏi đáp rút gọn, mỗi lớp phòng thủ bật tắt được."""
 import re
 
 from corpus import RUNBOOKS

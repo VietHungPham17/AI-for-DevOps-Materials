@@ -331,9 +331,9 @@ Chọn một dòng cho production và viết một câu giải thích, có nhắ
 - [ ] Nói được hai dòng cùng `hit@k = 1.0` thì chọn theo tiêu chí gì
 - [ ] Biết vì sao đổi số chiều bắt buộc nạp lại
 
-### Mở rộng (tùy chọn, chưa nằm trong phần đã chạy thử)
+### Mở rộng (tùy chọn, cần công cụ ngoài)
 
-Nếu bạn có PostgreSQL kèm pgvector, đây là lược đồ và truy vấn tương đương:
+Nếu bạn có PostgreSQL kèm pgvector, đây là lược đồ và truy vấn tương đương (đã chạy trên PostgreSQL 16 với pgvector 0.6.2; bản dùng thật nên từ 0.8.2):
 
 ```sql
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -362,7 +362,7 @@ ORDER BY embedding <=> $1
 LIMIT 5;
 ```
 
-Nếu bạn có Ollama và đã tải một model embedding, lưu file sau thành `ollama_embed.py`, chạy `python3 ollama_embed.py TEN_MODEL` để xem số chiều thật:
+Nếu bạn có Ollama và đã tải một model embedding (đoạn này mới kiểm cú pháp, chưa gọi Ollama thật), lưu file sau thành `ollama_embed.py`, chạy `python3 ollama_embed.py TEN_MODEL` để xem số chiều thật:
 
 ```python
 """Tùy chọn: lấy vector thật từ Ollama đang chạy trên máy bạn."""

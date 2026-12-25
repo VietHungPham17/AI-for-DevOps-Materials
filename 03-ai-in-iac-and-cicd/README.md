@@ -1,4 +1,4 @@
-# Module 3: AI cho Hạ tầng (IaC) & Đường ống CI/CD
+# Module 3: AI cho Hạ tầng (IaC) & Pipeline CI/CD
 
 Dùng AI viết Terraform, Dockerfile, manifest Kubernetes và pipeline mà không đưa lỗi của nó lên hệ thống thật: viết spec, dựng cổng kiểm, duyệt đúng bản sẽ chạy và gỡ lỗi bằng bằng chứng. Ví dụ xuyên suốt là `runbook-ai`, hệ thống tra cứu runbook cho đội vận hành.
 
@@ -9,7 +9,7 @@ Bạn nên học lần lượt từ Bài 01. Bản MD đọc ngay trên GitHub v
 | Bài | Nội dung | Đọc nhanh (MD) | PDF | Trạng thái |
 |:---:|---|---|---|---|
 | 01 | AI cho Infrastructure as Code | [01-ai-for-infrastructure-as-code.md](notes/01-ai-for-infrastructure-as-code.md) | [01-ai-for-infrastructure-as-code.pdf](slides/01-ai-for-infrastructure-as-code.pdf) | Hoàn thành |
-| 02 | AI trong đường ống CI/CD | [02-ai-in-cicd-pipelines.md](notes/02-ai-in-cicd-pipelines.md) | [02-ai-in-cicd-pipelines.pdf](slides/02-ai-in-cicd-pipelines.pdf) | Hoàn thành |
+| 02 | AI trong CI/CD Pipeline | [02-ai-in-cicd-pipelines.md](notes/02-ai-in-cicd-pipelines.md) | [02-ai-in-cicd-pipelines.pdf](slides/02-ai-in-cicd-pipelines.pdf) | Hoàn thành |
 |  | **Lab & Quiz Bài 01-02** | [01-02-iac-cicd-lab-quiz.md](labs/01-02-iac-cicd-lab-quiz.md) | [01-02-iac-cicd-lab-quiz.pdf](labs/01-02-iac-cicd-lab-quiz.pdf) | Hoàn thành |
 
 ## Cần chuẩn bị gì
