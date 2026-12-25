@@ -1,0 +1,10 @@
+_sources/
+_slide-builder/
+.DS_Store
+._*
+~$*.docx
+~$*.pptx
+~$*.xlsx
+Thumbs.db
+.env
+.env.*
