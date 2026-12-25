@@ -13,6 +13,6 @@ Nếu bạn mới bắt đầu học DevOps, bạn có thể xem trước bộ [
 | 3 | AI cho Hạ tầng (IaC) & Đường ống CI/CD | [03-ai-in-iac-and-cicd/](03-ai-in-iac-and-cicd/) | Hoàn thành |
 | 4 | AIOps, ChatOps & Ứng phó Sự cố | [04-aiops-chatops-and-incidents/](04-aiops-chatops-and-incidents/) | Hoàn thành |
 | 5 | Hạ tầng AI/LLM & Nền tảng MLOps | [05-ai-infrastructure-and-mlops/](05-ai-infrastructure-and-mlops/) | Hoàn thành |
-| 6 | Bảo mật AI, FinOps & Playbooks Triển khai | | Đang cập nhật |
+| 6 | Bảo mật AI, FinOps & Playbooks Triển khai | [06-security-finops-and-playbooks/](06-security-finops-and-playbooks/) | Hoàn thành |
 
 Tài liệu sẽ tiếp tục được cập nhật dần. Nếu thấy chỗ nào sai hoặc khó hiểu, bạn cứ [mở issue](https://github.com/VietHungPham17/AI-for-DevOps-Materials/issues) nhé.
