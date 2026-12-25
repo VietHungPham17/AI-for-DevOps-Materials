@@ -4,4 +4,15 @@
 
 Nếu bạn mới bắt đầu học DevOps, bạn có thể xem trước bộ [DevOps Learning Materials](https://github.com/VietHungPham17/DevOps-Learning-Materials).
 
-Tài liệu sẽ tiếp tục được cập nhật dần.
+## Mục lục
+
+| Module | Nội dung | Tài liệu | Trạng thái |
+|:---:|---|---|---|
+| 1 | AI Coding Agents cho DevOps | [01-ai-coding-agents/](01-ai-coding-agents/) | Hoàn thành |
+| 2 | Model Context Protocol (MCP) & Kết nối Công cụ Hạ tầng | | Đang cập nhật |
+| 3 | AI cho Hạ tầng (IaC) & Đường ống CI/CD | | Đang cập nhật |
+| 4 | AIOps, ChatOps & Ứng phó Sự cố | | Đang cập nhật |
+| 5 | Hạ tầng AI/LLM & Nền tảng MLOps | | Đang cập nhật |
+| 6 | Bảo mật AI, FinOps & Playbooks Triển khai | | Đang cập nhật |
+
+Tài liệu sẽ tiếp tục được cập nhật dần. Nếu thấy chỗ nào sai hoặc khó hiểu, bạn cứ [mở issue](https://github.com/VietHungPham17/AI-for-DevOps-Materials/issues) nhé.
